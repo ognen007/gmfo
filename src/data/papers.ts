@@ -639,7 +639,8 @@ export const papers: Paper[] = [
           en: "Historian and archivist whose research examines the Macedonian name and its historical uses. His contribution draws on archival and museum experience to consider territorial, collective and national identification, the organisation of documentary evidence, and the value of comparing materials from different origins.",
           mk: "Историчар и архивист чии истражувања се посветени на македонското име и неговите историски употреби. Неговиот придонес се потпира врз архивско и музејско искуство во разгледувањето на територијалната, колективната и националната идентификација, систематизацијата на документите и значењето на споредувањето материјали од различно потекло.",
         },
-        linkUrl: "https://www.arhiv.gov.mk/",
+        linkUrl:
+          "https://arhiv.mk/2022/01/17/%D0%B0%D1%80%D1%85%D0%B8%D0%B2%D1%81%D0%BA%D0%B0%D1%82%D0%B0-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%98%D0%B0-%D0%BD%D0%B0-%D0%B4%D1%80%D0%B6%D0%B0%D0%B2%D0%BD%D0%B8/",
         linkLabel: {
           en: "Research and publication background – State Archives",
           mk: "За истражувањето и публикацијата – Државен архив",
@@ -655,7 +656,7 @@ export const papers: Paper[] = [
           en: "Historian at Goce Delčev University in Štip, specialising in medieval history, Byzantine studies and questions of identity. His contribution examines historical names in their textual and institutional contexts, with particular attention to external designations, self-identification and the risks of projecting modern national categories onto medieval sources.",
           mk: "Историчар на Универзитетот „Гоце Делчев“ во Штип, специјализиран за средновековна историја, византологија и идентитетски прашања. Во својот придонес ги разгледува историските имиња во нивниот текстуален и институционален контекст, со посебно внимание на надворешните именувања, самоидентификацијата и ризикот од пренесување современи национални категории врз средновековните извори.",
         },
-        linkUrl: "https://www.ugd.edu.mk/index.php/sr/nastavnici/profile/2250",
+        linkUrl: "https://www.ugd.edu.mk/blog/vo-amfiteatar-so-prof-dr-stojko-stojkov/",
         linkLabel: {
           en: "Academic biography – Goce Delčev University",
           mk: "Академска биографија – Универзитет „Гоце Делчев“",
@@ -671,7 +672,7 @@ export const papers: Paper[] = [
           en: "Professor emeritus of East European Cultural History at Leipzig University and former deputy director of the Leibniz Institute for the History and Culture of Eastern Europe (GWZO). His work includes Macedonian history and the international contexts of Southeast Europe. His contribution considers political circumstances, historical interpretation and the possibilities and limits of international scholarly dialogue.",
           mk: "Професор емеритус по културна историја на Источна Европа на Универзитетот во Лајпциг и поранешен заменик-директор на Лајбницовиот институт за историја и култура на Источна Европа (GWZO). Неговата работа ја опфаќа македонската историја и меѓународните контексти на Југоисточна Европа. Во дискусијата ги разгледува политичките околности, историските толкувања и можностите и ограничувањата на меѓународниот научен дијалог.",
         },
-        linkUrl: "https://www.gwzo.de/stefan-troebst",
+        linkUrl: "https://www.leibniz-gwzo.de/de/institut/personen/team-z/alumni/stefan-troebst",
         linkLabel: {
           en: "Academic biography and publications – GWZO",
           mk: "Академска биографија и публикации – GWZO",
@@ -687,7 +688,8 @@ export const papers: Paper[] = [
           en: "Professor of Southeast European History and Politics at the University of Graz. His research addresses nationalism, political change and interethnic relations. His contribution places Macedonian identity within comparative approaches to nation formation and considers how historical narratives interact with contemporary political power and questions of recognition.",
           mk: "Професор по историја и политика на Југоисточна Европа на Универзитетот во Грац. Неговите истражувања ги опфаќаат национализмот, политичките промени и меѓуетничките односи. Во својот придонес го разгледува македонскиот идентитет преку компаративни пристапи кон создавањето на нациите и односот меѓу историските наративи, современата политичка моќ и признавањето на идентитетот.",
         },
-        linkUrl: "https://www.uni-graz.at/en/personen/bieber-f_florian.bieber",
+        linkUrl:
+          "https://online.uni-graz.at/kfu_online/wbForschungsportal.cbShowPortal?pCallType=PROFIL&pMode=I&pPersonNr=61315",
         linkLabel: {
           en: "Academic profile – University of Graz",
           mk: "Академски профил – Универзитет во Грац",
@@ -703,7 +705,7 @@ export const papers: Paper[] = [
           en: "Kire Trajkov moderated the roundtable, guided the exchange between the participants and hosted the public broadcast on his YouTube channel. His contribution helped bring the discussion to a wider English- and Macedonian-speaking audience.",
           mk: "Кире Трајков ја модерираше тркалезната маса, ја водеше размената меѓу учесниците и го реализираше јавниот пренос на својот канал на YouTube. Неговиот придонес овозможи дискусијата да стигне до поширока публика што зборува англиски и македонски јазик.",
         },
-        linkUrl: "https://www.youtube.com/@kiretrajkov",
+        linkUrl: "https://www.youtube.com/@trajkovkire",
         linkLabel: {
           en: "Kire Trajkov's YouTube channel",
           mk: "Каналот на Кире Трајков на YouTube",
