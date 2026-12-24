@@ -9,6 +9,7 @@ import {
   ExternalLink,
   Link2,
   CheckCircle2,
+  PlayCircle,
 } from "lucide-react";
 import { useState } from "react";
 import { useLanguage } from "../context/LanguageContext";
@@ -220,6 +221,20 @@ const PaperDetail = () => {
             </section>
           )}
 
+          {/* Principal Conclusion */}
+          {paper.principalConclusion && (
+            <section id="principal-conclusion" className="mb-8 scroll-mt-24">
+              <SectionHeading id="principal-conclusion">
+                {language === "en"
+                  ? "Principal Conclusion"
+                  : "Главен заклучок"}
+              </SectionHeading>
+              <p className="text-gray-700 leading-relaxed mt-4">
+                {paper.principalConclusion[language]}
+              </p>
+            </section>
+          )}
+
           {/* Citation */}
           <section id="citation" className="mb-8 scroll-mt-24">
             <SectionHeading id="citation">
@@ -427,9 +442,45 @@ const PaperDetail = () => {
                         {contributor.biography[language]}
                       </p>
                     )}
+                    {contributor.linkUrl && contributor.linkLabel && (
+                      <a
+                        href={contributor.linkUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 mt-2 text-sm text-secondary hover:text-primary hover:underline transition-colors"
+                      >
+                        <ExternalLink className="h-3.5 w-3.5" />
+                        {contributor.linkLabel[language]}
+                      </a>
+                    )}
                   </div>
                 ))}
               </div>
+            </section>
+          )}
+
+          {/* Roundtable Video */}
+          {paper.videoUrl && (
+            <section id="roundtable-video" className="border-t border-gray-200 pt-8 scroll-mt-24">
+              <SectionHeading id="roundtable-video">
+                {language === "en"
+                  ? "Roundtable Recording"
+                  : "Снимка од тркалезната маса"}
+              </SectionHeading>
+              <p className="text-gray-700 leading-relaxed mt-4">
+                {paper.videoDescription?.[language]}
+              </p>
+              <a
+                href={paper.videoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 mt-4 bg-red-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-red-700 transition-colors"
+              >
+                <PlayCircle className="h-5 w-5" />
+                {language === "en"
+                  ? "Watch the Roundtable"
+                  : "Погледни ја тркалезната маса"}
+              </a>
             </section>
           )}
 
@@ -490,6 +541,18 @@ const PaperDetail = () => {
                   </p>
                 )}
               </div>
+            </section>
+          )}
+
+          {/* Editorial Note */}
+          {paper.editorialNote && (
+            <section id="editorial-note" className="border-t border-gray-200 pt-6 mt-8">
+              <SectionHeading id="editorial-note">
+                {language === "en" ? "Editorial Note" : "Редакциска белешка"}
+              </SectionHeading>
+              <p className="text-sm text-gray-700 leading-relaxed mt-4">
+                {paper.editorialNote[language]}
+              </p>
             </section>
           )}
 

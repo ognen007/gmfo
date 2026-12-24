@@ -9,6 +9,11 @@ export interface Contributor {
     en: string;
     mk: string;
   };
+  linkUrl?: string;
+  linkLabel?: {
+    en: string;
+    mk: string;
+  };
 }
 
 export interface Paper {
@@ -74,6 +79,19 @@ export interface Paper {
     photo: string;
   };
   contributors?: Contributor[];
+  principalConclusion?: {
+    en: string;
+    mk: string;
+  };
+  videoUrl?: string;
+  videoDescription?: {
+    en: string;
+    mk: string;
+  };
+  editorialNote?: {
+    en: string;
+    mk: string;
+  };
   researchAreas?: {
     en: string[];
     mk: string[];
@@ -525,6 +543,204 @@ export const papers: Paper[] = [
       general: "contact@gmfe.org",
       website: "www.gmfe.org",
       academicProfiles: "Source-based research analysis. No external peer review is claimed for this edition.",
+    },
+  },
+  {
+    id: "2026-007",
+    number: "GMFE-RP-2026-004-EN-MK",
+    title: {
+      en: "Macedonian History, Identity and Cultural Continuity: Sources, Interpretations and Perspectives",
+      mk: "Македонската историја, идентитетот и културниот континуитет: извори, толкувања и перспективи",
+    },
+    subtitle: {
+      en: "An Editorial Synthesis of MHKI Roundtable I",
+      mk: "Редакциска синтеза на првата тркалезна маса во рамките на MHKI",
+    },
+    author: {
+      en: "Mirčo Krsteski / GMFE",
+      mk: "Мирчо Крстески / ГМФВ",
+    },
+    year: 2026,
+    categories: ["history", "identity", "heritage", "research"],
+    abstract: {
+      en: "How can Macedonian historical continuity be investigated while recognising that names, identities and institutions change over time? This paper synthesises the MHKI roundtable held on 20 November 2026, with contributions from Branislav Svetozarević-Pokorni, Stojko Stojkov, Stefan Troebst and Florian Bieber. It connects medieval source criticism, archival research, modern political history and comparative approaches to nation formation. The discussion examines the changing meanings of historical names, the distinction between external labels and self-identification, and the influence of politics on interpretations of the past. The essay's principal conclusion distinguishes the historical development of Macedonian identity from the legitimacy of contemporary Macedonian self-identification. It argues that continuity should be investigated in specific dimensions, through contextual reading and comparison of sources. Transparent presentation of evidence and competing interpretations offers a basis for further research and informed public discussion.",
+      mk: "Како може да се истражува македонскиот историски континуитет, имајќи предвид дека имињата, идентитетите и институциите се менуваат со текот на времето? Овој труд ја синтетизира тркалезната маса во рамките на MHKI, одржана на 20 ноември 2026 година, со придонеси од Бранислав Светозаревиќ-Покорни, Стојко Стојков, Штефан Требст и Флоријан Бибер. Тој ги поврзува критичкото читање на средновековните извори, архивското истражување, модерната политичка историја и компаративните пристапи кон создавањето на нациите. Дискусијата ги разгледува променливите значења на историските имиња, разликата меѓу надворешните именувања и самоидентификацијата, како и влијанието на политиката врз толкувањето на минатото. Главниот заклучок на есејот го разграничува историскиот развој на македонскиот идентитет од легитимноста на современата македонска самоидентификација. Континуитетот треба да се истражува во прецизно определени димензии, преку контекстуално читање и споредување на изворите. Транспарентното прикажување на доказите и спротивставените толкувања нуди основа за понатамошно истражување и информирана јавна дискусија.",
+    },
+    keywords: {
+      en: [
+        "Macedonian identity",
+        "cultural continuity",
+        "historical sources",
+        "archival research",
+        "nation formation",
+        "historiography",
+        "politics of history",
+      ],
+      mk: [
+        "македонски идентитет",
+        "културен континуитет",
+        "историски извори",
+        "архивско истражување",
+        "создавање на нациите",
+        "историографија",
+        "политичка употреба на историјата",
+      ],
+    },
+    researchContext: {
+      en: "The publication grew out of the first roundtable organised within the Macedonian Heritage & Knowledge Initiative (MHKI), one of GMFE's five programmes under Vision Eternal 2035. Convened by Mirčo Krsteski, the discussion brought together scholars working on different periods and methods to examine Macedonian history and identity in an international academic setting. Kire Trajkov moderated the English–Macedonian discussion and hosted its public broadcast on his YouTube channel. This essay develops the exchange into an accessible written synthesis, connecting the preservation of historical knowledge with critical research and public dialogue. As part of the GMFE Research Papers – Knowledge Series, it contributes to Vision Eternal 2035 through the documentation of heritage, international scholarly exchange and the wider availability of knowledge.",
+      mk: "Публикацијата произлезе од првата тркалезна маса организирана во рамките на Иницијативата за македонско наследство и знаење (MHKI), една од петте програми на ГМФВ во рамките на Визија ВЕЧНА 2035. На иницијатива на Мирчо Крстески, дискусијата обедини научници што истражуваат различни историски периоди и применуваат различни методи, со цел македонската историја и идентитет да се разгледаат во меѓународен академски дијалог. Кире Трајков ја модерираше дискусијата на англиски и македонски јазик и го реализираше јавниот пренос на својот канал на YouTube. Есејот ја преточува оваа размена во достапна писмена синтеза, поврзувајќи го зачувувањето на историското знаење со критичкото истражување и јавниот дијалог. Како дел од истражувачките трудови на ГМФВ – Серија за знаење, тој придонесува кон Визија ВЕЧНА 2035 преку документирање на наследството, меѓународна научна размена и поширока достапност на знаењето.",
+    },
+    publishedDate: "2026-11-20",
+    citation: {
+      en: "Krsteski, Mirčo / GMFE. (2026). Macedonian History, Identity and Cultural Continuity: Sources, Interpretations and Perspectives. MHKI Roundtable I editorial synthesis. GMFE Research Papers – Knowledge Series, No. GMFE-RP-2026-004-EN-MK. English and Macedonian edition. Global Macedonian Foundation Eternal.",
+      mk: "Крстески, Мирчо / ГМФВ. (2026). Македонската историја, идентитетот и културниот континуитет: извори, толкувања и перспективи. Редакциска синтеза на првата тркалезна маса во рамките на MHKI. Истражувачки трудови на ГМФВ – Серија за знаење, бр. GMFE-RP-2026-004-EN-MK. Англиско и македонско издание. Глобална Македонска Фондација Вечна.",
+    },
+    pdfUrl:
+      "https://drive.google.com/file/d/1IX-hTTmfFBUSFatljhckHt4o8P2dj9F_/view?usp=sharing",
+    principalConclusion: {
+      en: "Historical inquiry can examine how Macedonian identity developed while respecting contemporary Macedonian self-identification. The essay distinguishes the history of names, cultural practices, collective identifications and state institutions, whose timelines need not coincide. Its practical research priority is a documented corpus of sources, with clear provenance, reliable translations and competing interpretations presented alongside the evidence. This is the editorial conclusion drawn from the discussion, whose differences of interpretation remain visible.",
+      mk: "Историското истражување може да го испитува развојот на македонскиот идентитет, почитувајќи ја современата македонска самоидентификација. Есејот ја разграничува историјата на имињата, културните практики, колективните идентификации и државните институции, чии временски текови не мора да се совпаѓаат. Практичен истражувачки приоритет е документиран корпус на извори со јасно потекло, веродостојни преводи и различни толкувања прикажани покрај самите докази. Ова е редакциски заклучок изведен од дискусијата, во која разликите во толкувањето остануваат видливи.",
+    },
+    videoUrl: "https://www.youtube.com/watch?v=h8z8KM_CaVQ",
+    videoDescription: {
+      en: "Watch the discussion that forms the basis of this publication. The roundtable was held on 20 November 2026 in English and Macedonian, moderated and broadcast by Kire Trajkov.",
+      mk: "Погледнете ја дискусијата врз која се заснова оваа публикација. Тркалезната маса се одржа на 20 ноември 2026 година, на англиски и македонски јазик, со модерација и јавен пренос од Кире Трајков.",
+    },
+    contributors: [
+      {
+        role: {
+          en: "Publisher and Organiser",
+          mk: "Издавач и организатор",
+        },
+        name: "Global Macedonian Foundation Eternal (GMFE)",
+        biography: {
+          en: "GMFE organised the roundtable through its Macedonian Heritage & Knowledge Initiative and publishes this editorial synthesis within its Knowledge Series. The initiative connects research, the preservation of Macedonian heritage and international dialogue within Vision Eternal 2035.",
+          mk: "ГМФВ ја организираше тркалезната маса преку Иницијативата за македонско наследство и знаење и ја објавува оваа редакциска синтеза во својата Серија за знаење. Иницијативата ги поврзува истражувањето, зачувувањето на македонското наследство и меѓународниот дијалог во рамките на Визија ВЕЧНА 2035.",
+        },
+      },
+      {
+        role: {
+          en: "Concept, Coordination and Editorial Preparation",
+          mk: "Концепт, координација и редакциска подготовка",
+        },
+        name: "Mirčo Krsteski",
+        biography: {
+          en: "Chairman of the Global Macedonian Foundation Eternal. He developed the roundtable concept, convened the participants, coordinated the preparation and review of the essay, and prepared its editorial synthesis. This work connects the foundation's heritage and knowledge programme with international academic exchange and accessible public discussion.",
+          mk: "Претседател на Глобалната Македонска Фондација ВЕЧНА. Го осмисли концептот на тркалезната маса, ги поврза учесниците, ја координираше подготовката и прегледот на есејот и ја подготви неговата редакциска синтеза. Оваа работа ја поврзува програмата на фондацијата за наследство и знаење со меѓународната академска размена и достапната јавна дискусија.",
+        },
+      },
+      {
+        role: {
+          en: "Roundtable Participant",
+          mk: "Учесник на тркалезната маса",
+        },
+        name: "Doc. Dr. Branislav Svetozarević-Pokorni",
+        biography: {
+          en: "Historian and archivist whose research examines the Macedonian name and its historical uses. His contribution draws on archival and museum experience to consider territorial, collective and national identification, the organisation of documentary evidence, and the value of comparing materials from different origins.",
+          mk: "Историчар и архивист чии истражувања се посветени на македонското име и неговите историски употреби. Неговиот придонес се потпира врз архивско и музејско искуство во разгледувањето на територијалната, колективната и националната идентификација, систематизацијата на документите и значењето на споредувањето материјали од различно потекло.",
+        },
+        linkUrl: "https://www.arhiv.gov.mk/",
+        linkLabel: {
+          en: "Research and publication background – State Archives",
+          mk: "За истражувањето и публикацијата – Државен архив",
+        },
+      },
+      {
+        role: {
+          en: "Roundtable Participant",
+          mk: "Учесник на тркалезната маса",
+        },
+        name: "Prof. Dr. Stojko Stojkov",
+        biography: {
+          en: "Historian at Goce Delčev University in Štip, specialising in medieval history, Byzantine studies and questions of identity. His contribution examines historical names in their textual and institutional contexts, with particular attention to external designations, self-identification and the risks of projecting modern national categories onto medieval sources.",
+          mk: "Историчар на Универзитетот „Гоце Делчев“ во Штип, специјализиран за средновековна историја, византологија и идентитетски прашања. Во својот придонес ги разгледува историските имиња во нивниот текстуален и институционален контекст, со посебно внимание на надворешните именувања, самоидентификацијата и ризикот од пренесување современи национални категории врз средновековните извори.",
+        },
+        linkUrl: "https://www.ugd.edu.mk/index.php/sr/nastavnici/profile/2250",
+        linkLabel: {
+          en: "Academic biography – Goce Delčev University",
+          mk: "Академска биографија – Универзитет „Гоце Делчев“",
+        },
+      },
+      {
+        role: {
+          en: "Roundtable Participant",
+          mk: "Учесник на тркалезната маса",
+        },
+        name: "Prof. em. Dr. Stefan Troebst",
+        biography: {
+          en: "Professor emeritus of East European Cultural History at Leipzig University and former deputy director of the Leibniz Institute for the History and Culture of Eastern Europe (GWZO). His work includes Macedonian history and the international contexts of Southeast Europe. His contribution considers political circumstances, historical interpretation and the possibilities and limits of international scholarly dialogue.",
+          mk: "Професор емеритус по културна историја на Источна Европа на Универзитетот во Лајпциг и поранешен заменик-директор на Лајбницовиот институт за историја и култура на Источна Европа (GWZO). Неговата работа ја опфаќа македонската историја и меѓународните контексти на Југоисточна Европа. Во дискусијата ги разгледува политичките околности, историските толкувања и можностите и ограничувањата на меѓународниот научен дијалог.",
+        },
+        linkUrl: "https://www.gwzo.de/stefan-troebst",
+        linkLabel: {
+          en: "Academic biography and publications – GWZO",
+          mk: "Академска биографија и публикации – GWZO",
+        },
+      },
+      {
+        role: {
+          en: "Roundtable Participant",
+          mk: "Учесник на тркалезната маса",
+        },
+        name: "Prof. Dr. Florian Bieber",
+        biography: {
+          en: "Professor of Southeast European History and Politics at the University of Graz. His research addresses nationalism, political change and interethnic relations. His contribution places Macedonian identity within comparative approaches to nation formation and considers how historical narratives interact with contemporary political power and questions of recognition.",
+          mk: "Професор по историја и политика на Југоисточна Европа на Универзитетот во Грац. Неговите истражувања ги опфаќаат национализмот, политичките промени и меѓуетничките односи. Во својот придонес го разгледува македонскиот идентитет преку компаративни пристапи кон создавањето на нациите и односот меѓу историските наративи, современата политичка моќ и признавањето на идентитетот.",
+        },
+        linkUrl: "https://www.uni-graz.at/en/personen/bieber-f_florian.bieber",
+        linkLabel: {
+          en: "Academic profile – University of Graz",
+          mk: "Академски профил – Универзитет во Грац",
+        },
+      },
+      {
+        role: {
+          en: "Moderator and Broadcast Host",
+          mk: "Модератор и домаќин на јавниот пренос",
+        },
+        name: "Kire Trajkov",
+        biography: {
+          en: "Kire Trajkov moderated the roundtable, guided the exchange between the participants and hosted the public broadcast on his YouTube channel. His contribution helped bring the discussion to a wider English- and Macedonian-speaking audience.",
+          mk: "Кире Трајков ја модерираше тркалезната маса, ја водеше размената меѓу учесниците и го реализираше јавниот пренос на својот канал на YouTube. Неговиот придонес овозможи дискусијата да стигне до поширока публика што зборува англиски и македонски јазик.",
+        },
+        linkUrl: "https://www.youtube.com/@kiretrajkov",
+        linkLabel: {
+          en: "Kire Trajkov's YouTube channel",
+          mk: "Каналот на Кире Трајков на YouTube",
+        },
+      },
+    ],
+    researchAreas: {
+      en: [
+        "Macedonian history",
+        "Macedonian identity",
+        "cultural heritage",
+        "historical continuity",
+        "medieval studies",
+        "archival research",
+        "nationalism",
+        "historical memory",
+      ],
+      mk: [
+        "македонска историја",
+        "македонски идентитет",
+        "културно наследство",
+        "историски континуитет",
+        "средновековни студии",
+        "архивско истражување",
+        "национализам",
+        "историска меморија",
+      ],
+    },
+    contact: {
+      general: "contact@gmfe.org",
+      website: "www.gmfe.org",
+      academicProfiles:
+        "Academic biographies and institutional research pages are linked in the individual contributor profiles above.",
+    },
+    editorialNote: {
+      en: "This publication is an editorial synthesis of the recorded discussion. Historical interpretations are attributed to their speakers; the concluding assessment is editorial.",
+      mk: "Оваа публикација е редакциска синтеза на снимената дискусија. Историските толкувања им се припишуваат на нивните говорници, а заклучната оценка е редакциска.",
     },
   },
 ];
